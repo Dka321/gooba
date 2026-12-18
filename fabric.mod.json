@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "gooba",
+  "version": "1.0.0",
+  "name": "Gooba (singleplayer)",
+  "description": "Chest ESP, radar, waypoints en instant PvP-modules voor singleplayer-werelden.",
+  "environment": "client",
+  "entrypoints": { "client": ["gooba.GoobaClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
