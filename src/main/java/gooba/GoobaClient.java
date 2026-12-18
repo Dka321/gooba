@@ -109,7 +109,7 @@ public class GoobaClient implements ClientModInitializer {
                 if (ch == null) continue;
                 for (BlockEntity be : ch.getBlockEntities().values()) {
                     BlockPos bp = be.getPos();
-                    if (bp.getSquaredDistance(p.getPos()) > RANGE * RANGE) continue;
+                    if (bp.getSquaredDistancenew Vec3d(p.getX(), p.getY(), p.getZ())) > RANGE * RANGE) continue;
                     if (be instanceof ShulkerBoxBlockEntity) targets.add(new Target(bp, 0xFFFF55FF, "shulker"));
                     else if (be instanceof BarrelBlockEntity) targets.add(new Target(bp, 0xFFFFAA00, "barrel"));
                     else if (be instanceof ChestBlockEntity) targets.add(new Target(bp, 0xFF55FFFF, "chest"));
@@ -185,7 +185,7 @@ public class GoobaClient implements ClientModInitializer {
         if (waypointsOn) for (Waypoint w : waypoints) {
             Vec3d s = project(mc, new Vec3d(w.x() + .5, w.y() + 1, w.z() + .5));
             if (s != null) {
-                int dist = (int) mc.player.getPos().distanceTo(new Vec3d(w.x(), w.y(), w.z()));
+                int dist = (int) new Vec3d(mc.player.getX(), mc.player.getY(), mc.player.getZ()).distanceTo(new Vec3d(w.x(), w.y(), w.z()));
                 ctx.drawCenteredTextWithShadow(mc.textRenderer, w.name() + " [" + dist + "m]", (int) s.x, (int) s.y, 0xFF55FF55);
             }
         }
