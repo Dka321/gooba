@@ -1,0 +1,7 @@
+1. Maak een gratis account op github.com en een nieuwe lege repository.
+2. Upload ALLE bestanden uit deze map (inclusief de verborgen map .github).
+3. Ga naar tabblad "Actions" -> wacht tot "build" groen is.
+4. Klik op de run -> onderaan "Artifacts" -> download "gooba-jar".
+5. In de zip zit gooba-1.0.0.jar (dat is je ene mod-bestand; negeer de -sources.jar als die er is).
+6. Zet de jar + Fabric API jar in de mods-map van je Fabric 1.21.11 profiel.
+Als de build rode compilefouten toont: stuur ze naar Claude.
